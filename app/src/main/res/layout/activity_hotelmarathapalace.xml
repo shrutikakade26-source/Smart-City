@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back">
+
+    <ImageView
+        android:id="@+id/a"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="20dp"
+        android:layout_width="315dp"
+        android:layout_height="200dp"
+        android:background="@drawable/maratha"></ImageView>
+
+    <TextView
+        android:id="@+id/b"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:text="Hotel Maratha Palace ---->"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="5dp"
+        android:textSize="20dp"
+        android:textColor="@color/magenta"
+        android:layout_below="@+id/a"></TextView>
+
+    <TextView
+        android:id="@+id/c"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="In a commercial and residential area off the N48 national highway, this modest hotel is 5 km from the 16th-century Ajinkyatara Fort and 7 km from Satara railway station.
+The simple rooms come with cable TV, air-conditioning, and en suite bathrooms with limited hot water. Family rooms sleep up to 4 people. Room service is available 24/7.
+Amenities include 2 informal restaurants and a bar."
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="0dp"
+        android:textSize="14dp"
+        android:textColor="@color/wine"
+        android:layout_marginRight="20dp"
+        android:layout_below="@+id/b"></TextView>
+
+    <ImageView
+        android:id="@+id/d"
+        android:layout_below="@+id/c"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/direction"></ImageView>
+
+    <TextView
+        android:id="@+id/e"
+        android:layout_below="@+id/c"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_marginRight="20dp"
+        android:textSize="13dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_height="wrap_content"
+        android:text="Hotel Maratha Palace Plot 10-11, Pune-Bangalore Highway, Kodoli, Vilaspur Satara, Maharashtra 415001 India, Satara"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <ImageView
+        android:id="@+id/f"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/contacts"></ImageView>
+
+    <TextView
+        android:id="@+id/g"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_width="105dp"
+        android:layout_marginRight="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_height="20dp"
+        android:text=" 02162 220 074"
+        android:autoLink="phone"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <ImageView
+        android:id="@+id/h"
+        android:layout_below="@+id/f"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/email"></ImageView>
+
+    <TextView
+        android:id="@+id/i"
+        android:layout_below="@+id/g"
+        android:layout_marginTop="10dp"
+        android:layout_width="220dp"
+        android:layout_marginRight="20dp"
+        android:textColor="@color/blue"
+        android:textSize="13dp"
+        android:background="@color/white"
+        android:layout_height="20dp"
+        android:text=""
+        android:autoLink="web"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <TextView
+        android:layout_below="@+id/i"
+        android:id="@+id/j"
+        android:layout_marginTop="15dp"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:text="   Go to Maps --->     "></TextView>
+
+    <Button
+        android:id="@+id/launch"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="200dp"
+        android:background="@drawable/location"
+        android:layout_below="@+id/i"></Button>
+
+    <TextView
+        android:layout_below="@+id/j"
+        android:id="@+id/k"
+        android:layout_marginTop="15dp"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:text="  Bookings ---->     "></TextView>
+
+    <Button
+        android:id="@+id/reserve"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="200dp"
+        android:background="@drawable/reserve"
+        android:layout_below="@+id/j"/>
+
+</RelativeLayout>

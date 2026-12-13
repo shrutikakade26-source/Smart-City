@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/back"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="325dp"
+            android:layout_height="190dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="20dp"
+            android:background="@drawable/kass"></ImageView>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/black"
+            android:textColor="@color/white"
+            android:layout_width="325dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:text="    Kass Plateau The Flower Valley"></TextView>
+
+        <ImageView
+            android:layout_width="325dp"
+            android:layout_height="190dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/chalkewadi">
+        </ImageView>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/black"
+            android:textColor="@color/white"
+            android:layout_width="325dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:text="         Chalkewadi Wind Farm"></TextView>
+
+        <ImageView
+            android:layout_width="325dp"
+            android:layout_height="190dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/thosegar">
+        </ImageView>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/black"
+            android:textColor="@color/white"
+            android:layout_width="325dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:text="            The Thoseghar Falls"></TextView>
+
+        <ImageView
+            android:layout_width="325dp"
+            android:layout_height="190dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/mahabaeshwar">
+        </ImageView>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/black"
+            android:textColor="@color/white"
+            android:layout_width="325dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:text="      Mahabaleshwar Hill Station"></TextView>
+
+        <TextureView
+            android:layout_width="wrap_content"
+            android:layout_height="90dp"></TextureView>
+
+    </LinearLayout>
+</ScrollView>

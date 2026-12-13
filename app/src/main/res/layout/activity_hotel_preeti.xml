@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back">
+
+    <ImageView
+        android:id="@+id/a"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="20dp"
+        android:layout_width="315dp"
+        android:layout_height="200dp"
+        android:background="@drawable/preeti2"></ImageView>
+
+    <TextView
+        android:id="@+id/b"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:text="Hotel Preeti Executive  ---->"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="5dp"
+        android:textSize="20dp"
+        android:textColor="@color/darkpink"
+        android:layout_below="@+id/a"></TextView>
+
+    <TextView
+        android:id="@+id/c"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hotel Preeti Executive is a great choice for travellers looking for a 3 star hotel in Satara. It is located in MIDC.This Hotel stands out as one of the highly recommended hotel in Satara and is recommended by 90% of our guests. Hotel is rated 4.0 out of 5, which is considered as very good. From all the Budget hotels in Satara, Hotel Om Executive is very much popular among the tourists. The Hotel has standard Check-In time as 12:00 PM and Check-Out time as 12:00 PM."
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="0dp"
+        android:textSize="15dp"
+        android:textColor="@color/wine"
+        android:layout_marginRight="20dp"
+        android:layout_below="@+id/b"></TextView>
+
+    <ImageView
+        android:id="@+id/d"
+        android:layout_below="@+id/c"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/direction"></ImageView>
+
+    <TextView
+        android:id="@+id/e"
+        android:layout_below="@+id/c"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_marginRight="20dp"
+        android:textSize="13dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_height="wrap_content"
+        android:text=" P 8/1, Nh -4, Rahimatpur Road, Old Midc, Manik Nagar, Midc Near Degaon Phata, Satara, India, Maharashtra"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <ImageView
+        android:id="@+id/f"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/contacts"></ImageView>
+
+    <TextView
+        android:id="@+id/g"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_width="105dp"
+        android:layout_marginRight="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_height="20dp"
+        android:autoLink="phone"
+        android:text=" 1800 270 500"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <ImageView
+        android:id="@+id/h"
+        android:layout_below="@+id/f"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/email"></ImageView>
+
+    <TextView
+        android:id="@+id/i"
+        android:layout_below="@+id/g"
+        android:layout_marginTop="10dp"
+        android:layout_width="180dp"
+        android:layout_marginRight="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:textSize="13dp"
+        android:layout_height="20dp"
+        android:text="  https://www.hotelpreeti.in/"
+        android:autoLink="web"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <TextView
+        android:layout_below="@+id/i"
+        android:id="@+id/j"
+        android:layout_marginTop="15dp"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:text="   Go to Maps --->     "></TextView>
+
+    <Button
+        android:id="@+id/launch"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="200dp"
+        android:background="@drawable/location"
+        android:layout_below="@+id/i"/>
+
+    <TextView
+        android:layout_below="@+id/j"
+        android:id="@+id/k"
+        android:layout_marginTop="15dp"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:text="  Bookings ---->     "></TextView>
+
+    <Button
+        android:id="@+id/reserve"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="200dp"
+        android:background="@drawable/reserve"
+        android:layout_below="@+id/j"/>
+
+
+
+</RelativeLayout>

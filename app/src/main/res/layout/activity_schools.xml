@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="@drawable/back"
+android:orientation="vertical">
+
+<ImageButton
+    android:layout_marginLeft="20dp"
+    android:id="@+id/rayat"
+    android:layout_marginTop="20dp"
+    android:background="@drawable/rayat"
+    android:layout_width="150dp"
+    android:layout_height="150dp" />
+
+<TextView
+    android:textSize="20dp"
+    android:background="@color/white"
+    android:textColor="@color/wine"
+    android:layout_width="150dp"
+    android:layout_height="50dp"
+    android:layout_marginLeft="20dp"
+    android:layout_marginTop="160dp"
+    android:text="  Rayat English Medium School"></TextView>
+
+<ImageButton
+    android:layout_marginLeft="190dp"
+    android:id="@+id/nirmala"
+    android:layout_marginTop="20dp"
+    android:background="@drawable/nirmala"
+    android:layout_width="150dp"
+    android:layout_height="140dp"
+    ></ImageButton>
+
+<TextView
+    android:textSize="20dp"
+    android:background="@color/white"
+    android:textColor="@color/wine"
+    android:layout_width="150dp"
+    android:layout_height="50dp"
+    android:layout_marginLeft="190dp"
+    android:layout_marginTop="160dp"
+    android:text="Nirmala Convent School"></TextView>
+
+<ImageButton
+    android:layout_marginLeft="20dp"
+    android:layout_marginTop="220dp"
+    android:id="@+id/mona"
+    android:background="@drawable/mona"
+    android:layout_width="150dp"
+    android:layout_height="140dp"
+    ></ImageButton>
+
+<TextView
+    android:textSize="20dp"
+    android:background="@color/white"
+    android:textColor="@color/wine"
+    android:layout_width="150dp"
+    android:layout_height="30dp"
+    android:layout_marginLeft="20dp"
+    android:layout_marginTop="360dp"
+    android:text="   Mona School"></TextView>
+
+<ImageButton
+    android:layout_marginLeft="190dp"
+    android:layout_marginTop="220dp"
+    android:id="@+id/sainik"
+    android:background="@drawable/sainik"
+    android:layout_width="150dp"
+    android:layout_height="140dp"
+    ></ImageButton>
+
+<TextView
+    android:textSize="20dp"
+    android:background="@color/white"
+    android:textColor="@color/wine"
+    android:layout_width="150dp"
+    android:layout_height="30dp"
+    android:layout_marginLeft="190dp"
+    android:layout_marginTop="360dp"
+    android:text="   Sainik School"></TextView>
+
+<ImageButton
+    android:layout_marginLeft="20dp"
+    android:layout_marginTop="420dp"
+    android:id="@+id/english"
+    android:background="@drawable/newenglish"
+    android:layout_width="150dp"
+    android:layout_height="140dp"
+    ></ImageButton>
+
+<TextView
+    android:textSize="20dp"
+    android:background="@color/white"
+    android:textColor="@color/wine"
+    android:layout_width="150dp"
+    android:layout_height="50dp"
+    android:layout_marginLeft="20dp"
+    android:layout_marginTop="560dp"
+    android:text=" New English school"></TextView>
+
+<ImageButton
+    android:layout_marginLeft="190dp"
+    android:layout_marginTop="420dp"
+    android:background="@drawable/podar"
+    android:id="@+id/podar"
+    android:layout_width="150dp"
+    android:layout_height="140dp"
+    ></ImageButton>
+
+<TextView
+    android:textSize="20dp"
+    android:background="@color/white"
+    android:textColor="@color/wine"
+    android:layout_width="150dp"
+    android:layout_height="80dp"
+    android:layout_marginLeft="190dp"
+    android:layout_marginTop="560dp"
+    android:text="Podar International School"></TextView>
+
+</RelativeLayout>

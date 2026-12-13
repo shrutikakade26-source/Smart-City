@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Verification"
+        android:textSize="25dp"
+        android:layout_gravity="center"
+        android:textColor="@color/p"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="40dp"></TextView>
+
+    <TextView
+        android:id="@+id/a"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="We will send you a One Time Password"
+        android:textSize="18dp"
+        android:layout_gravity="center"
+        android:textColor="@color/black"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="80dp"></TextView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="on your phone number "
+        android:textSize="18dp"
+        android:textColor="@color/black"
+        android:layout_gravity="center"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="0dp"></TextView>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="37dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:hint="@string/edit_text_hint"
+        android:textColor="@color/black"
+        android:background="@color/white"
+        android:gravity="center"
+        android:id="@+id/mobile"
+        android:inputType="phone"></EditText>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="35dp"
+        android:layout_gravity="center"
+        android:text="  Send OTP  "
+        android:background="@drawable/rounded_blue"
+        android:textColor="@color/white"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:id="@+id/send"
+        android:layout_marginTop="10dp"></Button>
+
+    <TextView
+        android:id="@+id/c"
+        android:layout_below="@+id/b"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="You will get a OTP Via SMS"
+        android:textSize="18dp"
+        android:textColor="@color/black"
+        android:layout_marginStart="0dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="70dp"></TextView>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="37dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:hint="@string/edit_hint"
+        android:textColor="@color/black"
+        android:background="@color/white"
+        android:gravity="center"
+        android:id="@+id/otp"
+        android:inputType="phone"></EditText>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="35dp"
+        android:layout_gravity="center"
+        android:text="  Continue  "
+        android:background="@drawable/rounded_blue"
+        android:textColor="@color/white"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="10dp"
+        android:id="@+id/login"></Button>
+
+</LinearLayout>

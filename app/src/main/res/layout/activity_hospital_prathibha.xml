@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back">
+
+    <ImageView
+        android:id="@+id/a"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="20dp"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:background="@drawable/prathibha1"></ImageView>
+
+    <TextView
+        android:id="@+id/b"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="50dp"
+        android:text="Pratiba Hospital And Heart Care Center "
+        android:textColor="@color/magenta"
+        android:textSize="20dp"
+        android:textStyle="bold"></TextView>
+
+    <TextView
+        android:id="@+id/c"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pratibha Hospital is known for providing timely intensive care to patients and you can get in touch with them to check what are the various emergency services offered by the hospital."
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="10dp"
+        android:textSize="14dp"
+        android:textColor="@color/black"
+        android:layout_marginRight="20dp"
+        android:layout_below="@+id/a"></TextView>
+
+    <ImageView
+        android:id="@+id/d"
+        android:layout_below="@+id/c"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/direction"></ImageView>
+
+    <TextView
+        android:id="@+id/e"
+        android:layout_below="@+id/c"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_marginRight="20dp"
+        android:textSize="13dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_height="wrap_content"
+        android:text=" M2P8+G54, SH 58, Kalyani Nagar, Powai Naka, Satara, Maharashtra 415001"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <ImageView
+        android:id="@+id/f"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/contacts"></ImageView>
+
+    <TextView
+        android:id="@+id/g"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_width="105dp"
+        android:layout_marginRight="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_height="20dp"
+        android:text="  02162 226 200 "
+        android:autoLink="phone"
+        android:layout_marginLeft="60dp"></TextView>
+
+
+    <TextView
+        android:id="@+id/j"
+        android:layout_below="@+id/g"
+        android:layout_marginTop="15dp"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:text="   Go to Maps --->     "></TextView>
+
+    <Button
+        android:id="@+id/launch"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="200dp"
+        android:background="@drawable/location"
+        android:layout_below="@+id/g"></Button>
+
+</RelativeLayout>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/back"
+        android:orientation="vertical">
+
+        <ImageButton
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:id="@+id/civil"
+            android:background="@drawable/civilhospital"
+            android:layout_width="150dp"
+            android:layout_height="150dp" />
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/blue"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="160dp"
+            android:text="     Civil Hospital "></TextView>
+
+        <ImageButton
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/sanjevaan"
+            android:id="@+id/san"
+            android:layout_width="150dp"
+            android:layout_height="140dp"
+            ></ImageButton>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/blue"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="160dp"
+            android:text="      Sanjevaan"></TextView>
+
+        <ImageButton
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="220dp"
+            android:background="@drawable/prathibha"
+            android:id="@+id/prathibha"
+            android:layout_width="150dp"
+            android:layout_height="140dp"
+            ></ImageButton>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/blue"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="360dp"
+            android:text="      Prathibha  "></TextView>
+
+        <ImageButton
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="220dp"
+            android:background="@drawable/saiamrut"
+            android:id="@+id/sai"
+            android:layout_width="150dp"
+            android:layout_height="140dp"
+            ></ImageButton>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/blue"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="360dp"
+            android:text="        Saiamrut"></TextView>
+
+        <ImageButton
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="420dp"
+            android:background="@drawable/satarahospital"
+            android:id="@+id/satara"
+            android:layout_width="150dp"
+            android:layout_height="140dp"
+            ></ImageButton>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/blue"
+            android:layout_width="150dp"
+            android:layout_height="80dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="560dp"
+            android:text=" Satara Hospital          "></TextView>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/blue"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="585dp"
+            android:text="   and Research "></TextView>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/blue"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="610dp"
+            android:text="         Center"></TextView>
+
+    </RelativeLayout>
+</ScrollView>

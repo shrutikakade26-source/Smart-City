@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back">
+
+    <ImageView
+        android:id="@+id/b"
+        android:layout_width="280dp"
+        android:layout_height="50dp"
+       android:background="@drawable/trendslogo"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="20dp"
+        android:textSize="20dp"
+        android:textColor="@color/colorPrimaryDark"></ImageView>
+
+    <ImageView
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:id="@+id/c"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:background="@drawable/trends1"
+        android:layout_below="@+id/b"></ImageView>
+
+    <ImageView
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/trends2"
+        android:layout_below="@+id/b"></ImageView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="India’s largest fashion retail chain, TRENDS offers stylish, high-quality products across Women's wear, Men's wear, Kids' wear and Fashion accessories through a diversified portfolio of national and international brands."
+        android:layout_below="@+id/c"
+        android:textSize="15dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textColor="@color/darkpink"
+        android:id="@+id/d"></TextView>
+
+    <ImageView
+        android:id="@+id/e"
+        android:layout_below="@+id/d"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/direction"></ImageView>
+
+    <TextView
+        android:id="@+id/f"
+        android:layout_below="@+id/d"
+        android:layout_marginTop="15dp"
+        android:layout_width="wrap_content"
+        android:layout_marginRight="20dp"
+        android:textSize="13dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_height="wrap_content"
+        android:text=" Jain Mandir 29, Sadashiv Peth Satara, Maharashtra 415002 India"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <ImageView
+        android:id="@+id/g"
+        android:layout_below="@+id/f"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/contacts"></ImageView>
+
+    <TextView
+        android:id="@+id/h"
+        android:layout_below="@+id/f"
+        android:layout_marginTop="10dp"
+        android:layout_width="105dp"
+        android:layout_marginRight="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_height="20dp"
+        android:text=" 1800 891 0001 "
+        android:autoLink="phone"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <ImageView
+        android:id="@+id/i"
+        android:layout_below="@+id/h"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/email"></ImageView>
+
+    <TextView
+        android:id="@+id/j"
+        android:layout_below="@+id/g"
+        android:layout_marginTop="10dp"
+        android:layout_width="255dp"
+        android:layout_marginRight="20dp"
+        android:textSize="13dp"
+        android:textColor="@color/blue"
+        android:background="@color/white"
+        android:layout_height="20dp"
+        android:text=" https://reliancetrends.com/page/about-us"
+        android:autoLink="web"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <TextView
+        android:layout_below="@+id/i"
+        android:id="@+id/k"
+        android:layout_marginTop="15dp"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:text="   Go to Maps --->     "></TextView>
+
+    <Button
+        android:id="@+id/launch"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="200dp"
+        android:background="@drawable/location"
+        android:layout_below="@+id/i"></Button>
+
+</RelativeLayout>

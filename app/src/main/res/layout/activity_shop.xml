@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/back"
+        android:orientation="vertical">
+
+        <ImageButton
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="20dp"
+            android:id="@+id/city"
+            android:background="@drawable/citycenter"
+            android:layout_width="150dp"
+            android:layout_height="150dp" />
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/wine"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="160dp"
+            android:text="     City Center "></TextView>
+
+        <ImageButton
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="20dp"
+            android:id="@+id/mitali"
+            android:background="@drawable/mitali"
+            android:layout_width="150dp"
+            android:layout_height="140dp"
+            ></ImageButton>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/wine"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="160dp"
+            android:text="Mitali Collection "></TextView>
+
+        <ImageButton
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="220dp"
+            android:background="@drawable/hiramoti"
+            android:layout_width="150dp"
+            android:id="@+id/hiramoti"
+            android:layout_height="140dp"
+            ></ImageButton>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/wine"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="360dp"
+            android:text="       Hiramoti   "></TextView>
+
+        <ImageButton
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="220dp"
+            android:background="@drawable/gajanan"
+            android:id="@+id/gajanan"
+            android:layout_width="150dp"
+            android:layout_height="140dp"
+            ></ImageButton>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/wine"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="360dp"
+            android:text="Gajanan Center"></TextView>
+
+        <ImageButton
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="420dp"
+            android:background="@drawable/navrang"
+            android:id="@+id/navrang"
+            android:layout_width="150dp"
+            android:layout_height="140dp"
+            ></ImageButton>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/wine"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="560dp"
+            android:text="       Navrang "></TextView>
+
+        <ImageButton
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="420dp"
+            android:background="@drawable/priyadarshani"
+            android:id="@+id/priya"
+            android:layout_width="150dp"
+            android:layout_height="140dp"
+            ></ImageButton>
+
+        <TextView
+            android:textSize="20dp"
+            android:background="@color/white"
+            android:textColor="@color/wine"
+            android:layout_width="150dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="190dp"
+            android:layout_marginTop="560dp"
+            android:text="   Priyadarshani"></TextView>
+
+</RelativeLayout>

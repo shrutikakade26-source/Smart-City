@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bank"
+        android:id="@+id/bank"
+        android:layout_width="150dp"
+        android:layout_height="150dp" />
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="160dp"
+        android:text="          Banks"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/atm"
+        android:id="@+id/atm"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="160dp"
+        android:text="           ATM"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="220dp"
+        android:background="@drawable/fuel"
+        android:id="@+id/fuel"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="360dp"
+        android:text="    Fuel Station"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="220dp"
+        android:background="@drawable/police"
+        android:id="@+id/police"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="360dp"
+        android:text="    Police Station"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="420dp"
+        android:background="@drawable/bus"
+        android:id="@+id/bus"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="560dp"
+        android:text="Public transport  "></TextView>
+
+</RelativeLayout>

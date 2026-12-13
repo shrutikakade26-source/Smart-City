@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    android:orientation="vertical">
+
+    <Button
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="120dp"
+        android:textColorHint="@color/white"
+        android:layout_gravity="center"
+        android:backgroundTint="@color/p"
+        android:hint="Schools"
+        android:id="@+id/shop"
+        android:textSize="20dp"></Button>
+
+    <Button
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:textColorHint="@color/white"
+        android:layout_gravity="center"
+        android:backgroundTint="@color/p"
+        android:hint="Colleges"
+        android:id="@+id/mall"
+        android:textSize="20dp"></Button>
+
+</LinearLayout>

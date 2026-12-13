@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/gurwar"
+        android:id="@+id/a"
+        android:layout_width="150dp"
+        android:layout_height="150dp" />
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="160dp"
+        android:text="   Guruwar Bag"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/simitrs"
+        android:id="@+id/b"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="160dp"
+        android:text="Sumitraraje Udyan"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="220dp"
+        android:background="@drawable/gol"
+        android:id="@+id/c"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="360dp"
+        android:text="        Gol Bag"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="220dp"
+        android:background="@drawable/pratap"
+        android:id="@+id/d"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="360dp"
+        android:text="Ch.Pratap Singh Udyan"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="420dp"
+        android:background="@drawable/dnyan"
+        android:id="@+id/e"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="560dp"
+        android:text="Dnyanprasad Garden"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="420dp"
+        android:background="@drawable/ayur"
+        android:id="@+id/f"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="560dp"
+        android:text="Ayurvedic Garden"></TextView>
+
+</RelativeLayout>

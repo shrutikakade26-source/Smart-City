@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back">
+
+    <ImageView
+        android:id="@+id/a"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="20dp"
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:background="@drawable/coll"></ImageView>
+
+    <TextView
+        android:id="@+id/b"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="220dp"
+        android:layout_marginTop="60dp"
+        android:text="Office Of District Collector, Satara "
+        android:textColor="@color/magenta"
+        android:textSize="20dp"
+        android:textStyle="bold"></TextView>
+
+    <TextView
+        android:id="@+id/c"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Shri.Jitendra Dudi Collector and District Magistrate, Satara District"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="10dp"
+        android:textSize="14dp"
+        android:textColor="@color/black"
+        android:background="@color/white"
+        android:layout_marginRight="20dp"
+        android:layout_below="@+id/a"></TextView>
+
+    <TextView
+        android:id="@+id/k"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="In 1948, the district Satara (earlier called as Satara Province) comprised of 11 subdivisions namely Bijapur(Now a part of Karnataka State),Jaoli , Karad, Khanapur,Khatav,Koregaon, Pandharpur,Satara,Tasgaon,Walwa and Wai. In 1856, twelve new mahals were formed."
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="10dp"
+        android:textSize="14dp"
+        android:textColor="@color/black"
+        android:layout_marginRight="20dp"
+        android:layout_below="@+id/c"></TextView>
+
+    <ImageView
+        android:id="@+id/d"
+        android:layout_below="@+id/k"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/direction"></ImageView>
+
+    <TextView
+        android:id="@+id/e"
+        android:layout_below="@+id/k"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_marginRight="20dp"
+        android:textSize="13dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_height="wrap_content"
+        android:text=" 176, Khutale Rd, Budhwar Peth, Shukrawar Peth, Satara, Maharashtra 415002"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <ImageView
+        android:id="@+id/f"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/contacts"></ImageView>
+
+    <TextView
+        android:id="@+id/g"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_width="105dp"
+        android:layout_marginRight="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_height="20dp"
+        android:text=" 02162-232175 "
+        android:autoLink="phone"
+        android:layout_marginLeft="60dp"></TextView>
+
+
+    <TextView
+        android:id="@+id/j"
+        android:layout_below="@+id/g"
+        android:layout_marginTop="15dp"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:text="   Go to Maps --->     "></TextView>
+
+    <Button
+        android:id="@+id/launch"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="200dp"
+        android:background="@drawable/location"
+        android:layout_below="@+id/g"></Button>
+
+</RelativeLayout>

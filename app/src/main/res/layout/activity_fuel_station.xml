@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:id="@+id/shivraj"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/shivraj"
+        android:layout_width="150dp"
+        android:layout_height="150dp" />
+
+    <TextView
+        android:textSize="17dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="160dp"
+        android:text="Shivraj Petrolpump    "></TextView>
+
+    <ImageButton
+        android:id="@+id/indianoil"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/indianoil"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="160dp"
+        android:text="       Indian Oil "></TextView>
+
+    <ImageButton
+        android:id="@+id/badhiye"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="220dp"
+        android:background="@drawable/badhiyr"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="16dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="360dp"
+        android:text="Badhiye Petrolpump"></TextView>
+
+    <ImageButton
+        android:id="@+id/bharat"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="220dp"
+        android:background="@drawable/bhaeat"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="18dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="360dp"
+        android:text=" Bharat Petroleum"></TextView>
+
+    <ImageButton
+        android:id="@+id/hindustan"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="420dp"
+        android:background="@drawable/hindustan"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="15dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="560dp"
+        android:text="Hindustan Petroleum "></TextView>
+
+    <ImageButton
+        android:id="@+id/trimurti"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="420dp"
+        android:background="@drawable/trimurti"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="17dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="560dp"
+        android:text="Trimurti Petroleum"></TextView>
+
+</RelativeLayout>

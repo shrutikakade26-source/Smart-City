@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:id="@+id/bus"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bus"
+        android:layout_width="150dp"
+        android:layout_height="150dp" />
+
+    <TextView
+        android:textSize="18dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="160dp"
+        android:text="Satara Bus Stand"></TextView>
+
+    <ImageButton
+        android:id="@+id/rjbus"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/raj"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="17dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="160dp"
+        android:text="Rajwada Bus Stand"></TextView>
+
+    <ImageButton
+        android:id="@+id/rik"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="230dp"
+        android:background="@drawable/riks"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="360dp"
+        android:text="Rickshaw Stand"></TextView>
+
+</RelativeLayout>

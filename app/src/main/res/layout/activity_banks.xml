@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:id="@+id/sbi"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/sbi"
+        android:layout_width="150dp"
+        android:layout_height="150dp" />
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="160dp"
+        android:text="            SBI    "></TextView>
+
+    <ImageButton
+        android:id="@+id/icici"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/icici"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="160dp"
+        android:text="      ICICI Bank"></TextView>
+
+    <ImageButton
+        android:id="@+id/idbi"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="220dp"
+        android:background="@drawable/idbi"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="360dp"
+        android:text="      IDBI Bank"></TextView>
+
+    <ImageButton
+        android:id="@+id/rayat"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="220dp"
+        android:background="@drawable/rayat"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="18dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="360dp"
+        android:text="Rayat Sevak Bank"></TextView>
+
+    <ImageButton
+        android:id="@+id/axis"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="420dp"
+        android:background="@drawable/axis"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="560dp"
+        android:text="       Axis Bank "></TextView>
+
+    <ImageButton
+        android:id="@+id/hdfc"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="420dp"
+        android:background="@drawable/hdfc"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/wine"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="560dp"
+        android:text="     HDFC Bank"></TextView>
+
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Smart Satara</string>
+    <string name="my_api_key">AIzaSyCvLGCPj1qviaNY3L5AFR6YCcl3G5pituM</string>
+    <string name="message"><a href="https://www.hotelpreeti.in/">  www.hotel.Preeti</a></string>
+    <string name="manas"><a href="https://manasrestosataracity.business.site/">  www.hotel.manas</a></string>
+    <string name="edit_text_hint"><font size="13">Enter Mobile number</font></string>
+    <string name="edit_hint"><font size="13">Enter OTP</font></string>
+</resources>

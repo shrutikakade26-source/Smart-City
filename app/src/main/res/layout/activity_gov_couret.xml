@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back">
+
+    <ImageView
+        android:id="@+id/a"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="20dp"
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:background="@drawable/court"></ImageView>
+
+    <TextView
+        android:id="@+id/b"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="220dp"
+        android:layout_marginTop="60dp"
+        android:text="District and Sessions Court, Satara "
+        android:textColor="@color/magenta"
+        android:textSize="20dp"
+        android:textStyle="bold"></TextView>
+
+    <TextView
+        android:id="@+id/c"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" Smt.V.P.Patil (Chief Judicial Magistrate,) Satara District"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="10dp"
+        android:textSize="14dp"
+        android:textColor="@color/black"
+        android:background="@color/white"
+        android:layout_marginRight="20dp"
+        android:layout_below="@+id/a"></TextView>
+
+    <TextView
+        android:id="@+id/k"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="The above court building of Satara District Court was inaugurated on 2nd April 2003, at auspicious hands of Hon'ble The Chief Justice Shri C. K. Thakkar, Bombay High Court, (as his Lordship then was) on the auspicious day of Gudhi Padwa. The construction work of the building of Satara District Court was commenced in year 1996 and was completed in year 2003. Total area of court premises is 13460 Sq.Mtrs. and total area of court building is 4038 Sq.Mtrs. "
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="10dp"
+        android:textSize="14dp"
+        android:textColor="@color/black"
+        android:layout_marginRight="20dp"
+        android:layout_below="@+id/c"></TextView>
+
+    <ImageView
+        android:id="@+id/d"
+        android:layout_below="@+id/k"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/direction"></ImageView>
+
+    <TextView
+        android:id="@+id/e"
+        android:layout_below="@+id/k"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_marginRight="20dp"
+        android:textSize="13dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_height="wrap_content"
+        android:text=" SH 58, Powai Naka, Satara, Maharashtra 415001"
+        android:layout_marginLeft="60dp"></TextView>
+
+    <ImageView
+        android:id="@+id/f"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:background="@drawable/contacts"></ImageView>
+
+    <TextView
+        android:id="@+id/g"
+        android:layout_below="@+id/e"
+        android:layout_marginTop="10dp"
+        android:layout_width="105dp"
+        android:layout_marginRight="20dp"
+        android:background="@color/white"
+        android:textColor="@color/blue"
+        android:layout_height="20dp"
+        android:text=" 02162 235 355 "
+        android:autoLink="phone"
+        android:layout_marginLeft="60dp"></TextView>
+
+
+    <TextView
+        android:id="@+id/j"
+        android:layout_below="@+id/g"
+        android:layout_marginTop="15dp"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:text="   Go to Maps --->     "></TextView>
+
+    <Button
+        android:id="@+id/launch"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="200dp"
+        android:background="@drawable/location"
+        android:layout_below="@+id/g"></Button>
+
+</RelativeLayout>

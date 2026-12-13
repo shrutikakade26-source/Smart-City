@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "932687366856",
+    "project_id": "cpp-projrct",
+    "storage_bucket": "cpp-projrct.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932687366856:android:ebbb2f892443eee54633fd",
+        "android_client_info": {
+          "package_name": "com.example.cpp_projrct"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpQD6_mJKs6retcQeFzDpJAO0qCLC5JJI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

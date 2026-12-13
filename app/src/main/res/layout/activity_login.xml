@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="90dp"
+        android:text="Login"
+        android:textColor="@color/darkpink"
+        android:textStyle="normal"
+        android:textSize="40dp"
+        android:layout_height="80dp"></TextView>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:id="@+id/name"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textAlignment="center"
+        android:hint="Enter Name"></EditText>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="30dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="20dp"
+        android:background="@color/white"
+        android:id="@+id/pass"
+        android:inputType="textPassword"
+        android:textAlignment="center"
+        android:hint="Enter Password"></EditText>
+
+    <Button
+        android:layout_width="110dp"
+        android:layout_height="60dp"
+        android:hint="Login"
+        android:textColorHint="@color/white"
+        android:backgroundTint="@color/p"
+        android:textSize="20dp"
+        android:id="@+id/login"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"
+        ></Button>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="    Not Registered,then Sign-up Here   "
+        android:textColor="@color/blue"
+        android:id="@+id/register"
+        android:textSize="15dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="80dp"
+        android:background="@drawable/border"></Button>
+
+</LinearLayout>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back">
+
+    <ImageView
+        android:id="@+id/a"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="20dp"
+        android:layout_width="325dp"
+        android:layout_height="200dp"
+        android:background="@drawable/gol"></ImageView>
+
+    <TextView
+        android:id="@+id/b"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:text="Gol bag/Circular Garden---->"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="5dp"
+        android:textSize="20dp"
+        android:textColor="@color/magenta"
+        android:layout_below="@+id/a"></TextView>
+
+    <TextView
+        android:id="@+id/c"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gol Bag / Circular Garden is a garden located in Satara, Maharashtra. The average rating of this place is 4.60 out of 5 stars based on 24 reviews. The street address of this place is MXMQ+FPJ, Guruwar Peth, Satara, Maharashtra 415002, India. It is about 1.92 kilometers away from the Satara railway station.
+"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="0dp"
+        android:textSize="15dp"
+        android:textColor="@color/wine"
+        android:layout_marginRight="20dp"
+        android:layout_below="@+id/b"></TextView>
+
+    <ImageView
+        android:id="@+id/d"
+        android:layout_below="@+id/c"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="30dp"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:background="@drawable/direction"></ImageView>
+
+    <TextView
+        android:id="@+id/e"
+        android:layout_below="@+id/c"
+        android:layout_marginTop="10dp"
+        android:layout_width="wrap_content"
+        android:layout_marginRight="20dp"
+        android:textSize="15dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_height="wrap_content"
+        android:text="Guruwar Peth, Satara, Maharashtra 415002, India."
+        android:layout_marginLeft="60dp"></TextView>
+
+    <TextView
+        android:layout_below="@+id/d"
+        android:id="@+id/j"
+        android:layout_marginTop="25dp"
+        android:layout_width="160dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="20dp"
+        android:textAlignment="center"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:text="   Go to Maps --->     "></TextView>
+
+    <Button
+        android:id="@+id/launch"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="200dp"
+        android:background="@drawable/location"
+        android:layout_below="@+id/d"></Button>
+
+</RelativeLayout>

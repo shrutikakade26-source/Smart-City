@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+        <RelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/back"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="325dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginLeft="15dp"
+            android:background="@drawable/cityone"></ImageView>
+
+        <ImageView
+            android:layout_width="325dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="205dp"
+            android:layout_marginLeft="15dp"
+            android:background="@drawable/citytwo"></ImageView>
+
+                <Button
+                    android:layout_width="130dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="430dp"
+                    android:layout_marginLeft="30dp"
+                    android:id="@+id/places"
+                    android:background="@color/a"
+                    android:text="Famous Places"></Button>
+
+                <Button
+                    android:layout_width="130dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="430dp"
+                    android:layout_marginLeft="190dp"
+                    android:id="@+id/food"
+                    android:background="@color/a"
+                    android:text="Famous Food"></Button>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25dp"
+            android:text="City Info:"
+            android:textSize="25dp"
+            android:textStyle="italic"
+            android:layout_marginTop="490dp"
+            android:textColor="@color/p"></TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="10dp"
+            android:text="      SATARA was the capital of Maratha Kingdom spreaded over 14 lacks square kilometer. This land has rich heritage. Several great warriors, kings,saints, and great personalities create their historical evidence in the history of Maharashtra.In 2023, a communal clash in Satara's Pusesavali village stemming from a social media post led to one death and nineteen injuries. The victim, Nurul Hasan, was reportedly unconnected to the social media posts in question."
+            android:textSize="15dp"
+            android:layout_marginTop="530dp"
+            android:textColor="@color/black"></TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="10dp"
+            android:textSize="15dp"
+            android:text="   In 2024, a communal clash in Satara's Pusesavali village stemming from a social media post led to one death and nineteen injuries.The victim, Nurul Hasan, was reportedly unconnected to the social media posts in question."
+            android:layout_marginTop="705dp"
+            android:textColor="@color/black"></TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="10dp"
+            android:textSize="15dp"
+            android:text="   Satara is famous for the Kaas Plateau, Thoseghar, and a lot of natural sites present in the vicinity of the city. Kass Plateau has been awarded as a UNESCO's World Heritage Site (WHS). In the monsoon months, the Kaas Pathar, as it is locally known, transforms into a beautiful wildflower wonderland."
+            android:layout_marginTop="800dp"
+            android:textColor="@color/black"></TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="200dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="10dp"
+            android:textSize="15dp"
+            android:layout_marginTop="930dp"
+            android:text="    National Highway 48 (formerly National Highway 4) passes through Satara, between Karad and Khandala.Kaas Plateau, a valley of flowers, is situated 25 km away from Satara. The Satara District experiences earthquakes of minor magnitudes. the epicenter of these earthquakes are scattered in Patan Taluka."
+            android:textColor="@color/black"></TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="200dp"
+            android:layout_marginLeft="15dp"
+            android:textSize="15dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="1060dp"
+            android:text="     There are many ancient temples in the city like the Krishneshwar temple, Gare Ganpati, Abhayankar Vishnu mandir, Bhairoba temple in Karanja, Bhavani Mata Mandir, Shiva temple near Kanharwada and the famous Dholya Ganpati which is also the village deity.  "
+            android:textColor="@color/black"></TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="250dp"
+            android:layout_marginLeft="15dp"
+            android:textSize="15dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="1170dp"
+            android:text="      Among newly built temples the Chidambaram temple is the most famous one. It is the replica of the famous temple of Lord Chidambaram situated in the southern state of Tamil Nadu. There are many lakes in the city like the Mangalwar lake, Moti lake, Phutke lake, Sakhar lake, Hatti lake, Mandare lake to name a few. On the way to Sajjangad a beautiful temple of Lord Ganapati is situated. Kurneshwar, Datta and Hanuman temple are also in this premises."
+            android:textColor="@color/black"></TextView>
+
+    </RelativeLayout>
+</ScrollView>

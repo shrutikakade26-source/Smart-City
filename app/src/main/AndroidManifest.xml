@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission
+        android:name="android.permission.SEND_SMS"
+        tools:ignore="PermissionImpliesUnsupportedChromeOsHardware" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/anisha"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar"
+        tools:targetApi="31">
+        <activity
+            android:name=".SOS_Help"
+            android:exported="false" />
+        <activity
+            android:name=".Hotel_Bookings"
+            android:exported="false" />
+        <activity
+            android:name=".OTP"
+            android:exported="false" />
+        <activity
+            android:name=".Public_Rickshaw"
+            android:exported="false" />
+        <activity
+            android:name=".public_rajwadabusstand"
+            android:exported="false" />
+        <activity
+            android:name=".Public_sataraBusStand"
+            android:exported="false" />
+        <activity
+            android:name=".library"
+            android:exported="false" />
+        <activity
+            android:name=".Petrol_Trimurti"
+            android:exported="false" />
+        <activity
+            android:name=".Petrol_Hindustan"
+            android:exported="false" />
+        <activity
+            android:name=".Petrol_Bharat"
+            android:exported="false" />
+        <activity
+            android:name=".Petrol_Badhiye"
+            android:exported="false" />
+        <activity
+            android:name=".Petrol_Indianoil"
+            android:exported="false" />
+        <activity
+            android:name=".Petrol_Shivraj"
+            android:exported="false" />
+        <activity
+            android:name=".Atm_idbi"
+            android:exported="false" />
+        <activity
+            android:name=".Atm_Boi"
+            android:exported="false" />
+        <activity
+            android:name=".Atm_Icici"
+            android:exported="false" />
+        <activity
+            android:name=".Atm_Sbi"
+            android:exported="false" />
+        <activity
+            android:name=".Atm_Hdfc"
+            android:exported="false" />
+        <activity
+            android:name=".Atm_kotak"
+            android:exported="false" />
+        <activity
+            android:name=".Bank_Hdfc"
+            android:exported="false" />
+        <activity
+            android:name=".policemidc"
+            android:exported="false" />
+        <activity
+            android:name=".policecyber"
+            android:exported="false" />
+        <activity
+            android:name=".policeshahupuri"
+            android:exported="false" />
+        <activity
+            android:name=".policetraffic"
+            android:exported="false" />
+        <activity
+            android:name=".policesatarataluka"
+            android:exported="false" />
+        <activity
+            android:name=".policesataracity"
+            android:exported="false" />
+        <activity
+            android:name=".Bank_axis"
+            android:exported="false" />
+        <activity
+            android:name=".Bank_Royalsevak"
+            android:exported="false" />
+        <activity
+            android:name=".Bank_IDBI"
+            android:exported="false" />
+        <activity
+            android:name=".Bank_ICICI"
+            android:exported="false" />
+        <activity
+            android:name=".Bank_Sbi"
+            android:exported="false" />
+        <activity
+            android:name=".Public_transport"
+            android:exported="false" />
+        <activity
+            android:name=".Police_station"
+            android:exported="false" />
+        <activity
+            android:name=".Fuel_station"
+            android:exported="false" />
+        <activity
+            android:name=".ATM"
+            android:exported="false" />
+        <activity
+            android:name=".Banks"
+            android:exported="false" />
+        <activity
+            android:name=".Park_ayurvedic"
+            android:exported="false" />
+        <activity
+            android:name=".Park_dnyanprasad"
+            android:exported="false" />
+        <activity
+            android:name=".Park_pratapsingh"
+            android:exported="false" />
+        <activity
+            android:name=".Park_Golbag"
+            android:exported="false" />
+        <activity
+            android:name=".Park_sumitraraje"
+            android:exported="false" />
+        <activity
+            android:name=".Park_gurwar"
+            android:exported="false" />
+        <activity
+            android:name=".Gov_rto"
+            android:exported="false" />
+        <activity
+            android:name=".Gov_zp"
+            android:exported="false" />
+        <activity
+            android:name=".Gov_couret"
+            android:exported="false" />
+        <activity
+            android:name=".Gov_postoffice"
+            android:exported="false" />
+        <activity
+            android:name=".Gov_collector"
+            android:exported="false" />
+        <activity
+            android:name=".Hospital_satarahospital"
+            android:exported="false" />
+        <activity
+            android:name=".Hospital_saiamrut"
+            android:exported="false" />
+        <activity
+            android:name=".Hospital_prathibha"
+            android:exported="false" />
+        <activity
+            android:name=".Hospital_sanjeevan"
+            android:exported="false" />
+        <activity
+            android:name=".Mall_7star"
+            android:exported="false" />
+        <activity
+            android:name=".hospitalcivil"
+            android:exported="false" />
+        <activity
+            android:name=".fortchandan"
+            android:exported="false" />
+        <activity
+            android:name=".fortSajjangad"
+            android:exported="false" />
+        <activity
+            android:name=".fortvasota"
+            android:exported="false" />
+        <activity
+            android:name=".fortkalyangad"
+            android:exported="false" />
+        <activity
+            android:name=".fortpratapgad"
+            android:exported="false" />
+        <activity
+            android:name=".fortajinkyatara"
+            android:exported="false" />
+        <activity
+            android:name=".Mall_dmart"
+            android:exported="false" />
+        <activity
+            android:name=".Mall_relaince"
+            android:exported="false" />
+        <activity
+            android:name=".Mall_trends"
+            android:exported="false" />
+        <activity
+            android:name=".Shop_priyadarshami"
+            android:exported="false" />
+        <activity
+            android:name=".Shop_navrang"
+            android:exported="false" />
+        <activity
+            android:name=".Shop_gajanan"
+            android:exported="false" />
+        <activity
+            android:name=".Shop_Hiramoti"
+            android:exported="false" />
+        <activity
+            android:name=".Shop_mitali"
+            android:exported="false" />
+        <activity
+            android:name=".Shop_citycenter"
+            android:exported="false" />
+        <activity
+            android:name=".collegearvind"
+            android:exported="false" />
+        <activity
+            android:name=".Famous_places"
+            android:exported="false" />
+        <activity
+            android:name=".Famous_food"
+            android:exported="false" />
+        <activity
+            android:name=".collegedg"
+            android:exported="false" />
+        <activity
+            android:name=".collegedynashree"
+            android:exported="false" />
+        <activity
+            android:name=".collegeycis"
+            android:exported="false" />
+        <activity
+            android:name=".collegeismail"
+            android:exported="false" />
+        <activity
+            android:name=".collegekbp"
+            android:exported="false" />
+        <activity
+            android:name=".schoolpodar"
+            android:exported="false" />
+        <activity
+            android:name=".schoolnewenglish"
+            android:exported="false" />
+        <activity
+            android:name=".schoolsainik"
+            android:exported="false" />
+        <activity
+            android:name=".schoolmona"
+            android:exported="false" />
+        <activity
+            android:name=".schoolrayat"
+            android:exported="false" />
+        <activity
+            android:name=".schoolnirmala"
+            android:exported="false" />
+        <activity
+            android:name=".hotelmarathapalace"
+            android:exported="false" />
+        <activity
+            android:name=".hotelsadguru"
+            android:exported="false" />
+        <activity
+            android:name=".HotelNation"
+            android:exported="false" />
+        <activity
+            android:name=".HotelMaharaja"
+            android:exported="false" />
+        <activity
+            android:name=".HotelChandravilas"
+            android:exported="false" />
+        <activity
+            android:name=".Hotellakeview"
+            android:exported="false" />
+        <activity
+            android:name=".HotelFern"
+            android:exported="false" />
+        <activity
+            android:name=".Hotelmanas"
+            android:exported="false" />
+        <activity
+            android:name=".HotelPreeti"
+            android:exported="false" />
+        <activity
+            android:name=".parks"
+            android:exported="false" />
+        <activity
+            android:name=".utilitylocator"
+            android:exported="false" />
+        <activity
+            android:name=".governmentoffices"
+            android:exported="false" />
+        <activity
+            android:name=".colleges"
+            android:exported="false" />
+        <activity
+            android:name=".schools"
+            android:exported="false" />
+        <activity
+            android:name=".education"
+            android:exported="false" />
+        <activity
+            android:name=".Fort"
+            android:exported="false" />
+        <activity
+            android:name=".Hospitals"
+            android:exported="false" />
+        <activity
+            android:name=".mall"
+            android:exported="false" />
+        <activity
+            android:name=".shop"
+            android:exported="false" />
+        <activity
+            android:name=".Shopping"
+            android:exported="false" />
+        <activity
+            android:name=".City"
+            android:exported="false" />
+        <activity
+            android:name=".Hotels"
+            android:exported="false" />
+        <activity
+            android:name=".splash"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Feedback"
+            android:exported="false" />
+        <activity
+            android:name=".Contactus"
+            android:exported="false" />
+        <activity
+            android:name=".Signup"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".homepage"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/my_api_key" />
+    </application>
+
+</manifest>

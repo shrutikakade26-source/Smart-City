@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    android:orientation="vertical">
+
+    <ImageButton
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="20dp"
+        android:id="@+id/kbp"
+        android:background="@drawable/kbp"
+        android:layout_width="150dp"
+        android:layout_height="150dp" />
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="160dp"
+        android:text="         KBP  Collage,Satara"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="20dp"
+        android:id="@+id/arvind"
+        android:background="@drawable/arvind"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="160dp"
+        android:text="Arvind Gavli collage"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="220dp"
+        android:id="@+id/d"
+        android:background="@drawable/dnyanshree"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="360dp"
+        android:text="Dnyanshree Institute"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="220dp"
+        android:id="@+id/yc"
+        android:background="@drawable/ycclg"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="360dp"
+        android:text="Yashwantrao Chavan Institute"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="420dp"
+        android:background="@drawable/djclg"
+        android:id="@+id/dj"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="560dp"
+        android:text="DG College Of Commerce"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="420dp"
+        android:id="@+id/i"
+        android:background="@drawable/ismail"
+        android:layout_width="150dp"
+        android:layout_height="140dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:background="@color/white"
+        android:textColor="@color/black"
+        android:layout_width="150dp"
+        android:layout_height="80dp"
+        android:layout_marginLeft="190dp"
+        android:layout_marginTop="560dp"
+        android:text="Ismailsaheb Mulla Law College"></TextView>
+
+</RelativeLayout>

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/back">
+
+    <ImageButton
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="35dp"
+        android:background="@drawable/city"
+        android:id="@+id/city"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="45dp"
+        android:layout_marginTop="135dp"
+        android:text="City"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="140dp"
+        android:layout_marginTop="35dp"
+        android:id="@+id/hotel"
+        android:background="@drawable/hotel"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="160dp"
+        android:layout_marginTop="135dp"
+        android:text="Hotel"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="265dp"
+        android:layout_marginTop="35dp"
+        android:background="@drawable/shopping"
+        android:layout_width="90dp"
+        android:id="@+id/shopping"
+        android:layout_height="90dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="275dp"
+        android:layout_marginTop="135dp"
+        android:text="Shopping"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/hospital"
+        android:layout_width="90dp"
+        android:id="@+id/hospital"
+        android:layout_height="90dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="24dp"
+        android:layout_marginTop="300dp"
+        android:text="Hospital"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="140dp"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/utility"
+        android:id="@+id/utility"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="163dp"
+        android:layout_marginTop="300dp"
+        android:text="Utility"></TextView>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="157dp"
+        android:layout_marginTop="320dp"
+        android:text="Locator"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="265dp"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/fort"
+        android:id="@+id/fort"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="290dp"
+        android:layout_marginTop="300dp"
+        android:text="Fort"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="375dp"
+        android:background="@drawable/edu"
+        android:id="@+id/education"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="475dp"
+        android:text="Education"></TextView>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="495dp"
+        android:text="Hub"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="140dp"
+        android:layout_marginTop="375dp"
+        android:background="@drawable/park"
+        android:id="@+id/park"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="170dp"
+        android:layout_marginTop="475dp"
+        android:text="Park"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="265dp"
+        android:layout_marginTop="375dp"
+        android:background="@drawable/gov"
+        android:layout_width="90dp"
+        android:id="@+id/gov"
+        android:layout_height="90dp"
+        ></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="475dp"
+        android:text="Government"></TextView>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="280dp"
+        android:layout_marginTop="495dp"
+        android:text="Offices"></TextView>
+
+    <ImageButton
+        android:layout_marginLeft="140dp"
+        android:layout_marginTop="530dp"
+        android:background="@drawable/library"
+        android:id="@+id/libraray"
+        android:layout_width="90dp"
+        android:layout_height="90dp"></ImageButton>
+
+    <TextView
+        android:textSize="20dp"
+        android:textColor="@color/p"
+        android:layout_width="wrap_content"
+        android:layout_height="31dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="150dp"
+        android:layout_marginTop="620dp"
+        android:text="Libraray"></TextView>
+
+</RelativeLayout>
